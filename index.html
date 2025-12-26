@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <h1 class="title">Task Tracker</h1>
+            <p>Stay organized and productive</p>
+        </header>
+
+        <div id="input-section">
+            <div class="input-group">
+                <input id="add-task" type="text" placeholder="What needs to be done?" />
+                <button id="addbtn" class="btn primary">Add Task</button>
+            </div>
+            <button id="clearbtn" class="btn secondary">Clear Completed</button>
+        </div>
+
+        <div id="stats-container">
+            <div class="stat-box">
+                <span class="stat-label">Total</span>
+                <span id="totalcount" class="stat-number">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">Completed</span>
+                <span id="completedcount" class="stat-number">0</span>
+            </div>
+        </div>
+
+        <ul id="list">
+            </ul>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
